@@ -2,12 +2,12 @@ let herois = [
     { nome: "Frodo", xp: 7500 },
     { nome: "Sam", xp: 950 },
     { nome: "Aragorn", xp: 9000 },
-    { nome: "Gandalf", xp: 12000 },
+    { nome: "Gandalf o Cinzento", xp: 12000 },
     { nome: "Legolas", xp: 8000 },
     { nome: "Gimli", xp: 3000 },
     { nome: "Boromir", xp: 6000 },
     { nome: "Gollum", xp: 500 },
-    { nome: "Saruman", xp: 11000 },
+    { nome: "Saruman O Branco", xp: 11000 },
     { nome: "Sauron", xp: 35000 }
 ];
 
