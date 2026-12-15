@@ -266,11 +266,6 @@ Para deixar o exercício mais criativo, foi aplicado o tema de **O Senhor dos An
 | 10.001 ou mais → Radiante | 10.001 a 20.000 → **Istari**       |
 |                           | acima de 20.000 → **Semi-Deus**    |
  
-Para seguir exatamente o enunciado, basta substituir as duas últimas linhas da cadeia por:
- 
-```javascript
-else nivel = "Radiante";
-```
  
 ---
  
